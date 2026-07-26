@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import { FaChevronLeft, FaChevronRight } from 'react-icons/fa';
 
 interface PaginationProps {
@@ -149,4 +150,4 @@ const Pagination = ({
   );
 };
 
-export default Pagination;
+export default memo(Pagination);

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, memo } from 'react';
 
 interface RobustImageProps {
   src: string;
@@ -64,4 +64,4 @@ export const RobustImage = ({
 
 
 
-export default RobustImage;
+export default memo(RobustImage);

@@ -2,6 +2,7 @@ import { TestimonialHeader } from './TestimonialHeader';
 import { TestimonialContent } from './TestimonialContent';
 import { TestimonialActions } from './TestimonialActions';
 import type { Testimonial } from '@/features/testimonial/testimonialTypes';
+import { memo } from 'react';
 
 interface TestimonialCardProps {
   testimonial: Testimonial;
@@ -41,4 +42,4 @@ export const TestimonialCard = ({
   );
 };
 
-export default TestimonialCard;
+export default memo(TestimonialCard);

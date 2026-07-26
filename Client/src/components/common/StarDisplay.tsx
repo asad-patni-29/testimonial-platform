@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import { FaStar } from 'react-icons/fa';
 
 interface StarDisplayProps {
@@ -39,4 +40,4 @@ export const StarDisplay = ({
   );
 };
 
-export default StarDisplay;
+export default memo(StarDisplay);

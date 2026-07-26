@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import { RobustImage } from './RobustImage';
 import { getInitials, getNameGradient } from '@/shared/utils/name-utils';
 
@@ -60,4 +61,4 @@ export const UserAvatar = ({
   );
 };
 
-export default UserAvatar;
+export default memo(UserAvatar);

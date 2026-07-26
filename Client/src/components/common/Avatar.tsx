@@ -1,23 +1,24 @@
-import { RobustImage } from './RobustImage';
-import { getInitials, getNameGradient } from '@/shared/utils/name-utils';
+import { memo } from "react";
+import { RobustImage } from "./RobustImage";
+import { getInitials, getNameGradient } from "@/shared/utils/name-utils";
 
 interface AvatarProps {
   name: string;
   photoUrl?: string | null;
-  size?: 'sm' | 'md' | 'lg';
+  size?: "sm" | "md" | "lg";
   className?: string;
 }
 
-export default function Avatar({
+const Avatar = ({
   name,
   photoUrl,
-  size = 'md',
-  className = '',
-}: AvatarProps) {
+  size = "md",
+  className = "",
+}: AvatarProps) => {
   const sizeClasses = {
-    sm: 'w-10 h-10 text-sm',
-    md: 'w-14 h-14 text-xl',
-    lg: 'w-20 h-20 text-2xl',
+    sm: "w-10 h-10 text-sm",
+    md: "w-14 h-14 text-xl",
+    lg: "w-20 h-20 text-2xl",
   };
 
   const initials = getInitials(name);
@@ -48,4 +49,6 @@ export default function Avatar({
       )}
     </div>
   );
-}
+};
+
+export default memo(Avatar);

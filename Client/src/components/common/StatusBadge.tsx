@@ -1,5 +1,6 @@
 import { TestimonialStatus } from '@/features/testimonial/testimonialTypes';
 import { getStatusBadgeClasses, getStatusText } from '@/shared/utils/status-utils';
+import { memo } from 'react';
 
 interface StatusBadgeProps {
   status: TestimonialStatus;
@@ -20,4 +21,4 @@ export const StatusBadge = ({ status, className = '' }: StatusBadgeProps) => {
   );
 };
 
-export default StatusBadge;
+export default memo(StatusBadge);
